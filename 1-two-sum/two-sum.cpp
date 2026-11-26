@@ -1,20 +1,17 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
+        vector<int> ans;
+        for(int i=0; i<nums.size(); i++){
+            for(int j=i+1; j<nums.size(); j++){
+                int sum = nums[i] + nums[j];
+                if(sum == target){
+                    ans.push_back(i);
+                    ans.push_back(j);
+                }
 
-        unordered_map<int, int> mp;
-
-        for (int i = 0; i < nums.size(); i++) {
-
-            int needed = target - nums[i];
-
-            if (mp.find(needed) != mp.end()) {
-                return {mp[needed], i};
             }
-
-            mp[nums[i]] = i;
         }
-
-        return {};
+        return ans;
     }
 };
