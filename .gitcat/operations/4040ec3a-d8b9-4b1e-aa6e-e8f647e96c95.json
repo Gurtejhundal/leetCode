@@ -1,0 +1,208 @@
+{
+  "operationId": "4040ec3a-d8b9-4b1e-aa6e-e8f647e96c95",
+  "kind": "migration",
+  "baseHead": "be007bbf5095a77479f9af22e33b65e8eae917f7",
+  "branch": "gitcat/migration-2026-12-01-53b96d4e",
+  "files": [
+    {
+      "path": "Bit-Manipulation/LeetCode/0136-single-number/xor.cpp",
+      "before": null,
+      "after": "d8e253a5b2094f88b158dfbe798e64511e34d97e1cf5362efe767618b75cbeb7"
+    },
+    {
+      "path": "Arrays/LeetCode/0001-two-sum/brute-force.cpp",
+      "before": null,
+      "after": "ab10d776f5d742207bf81bdaa56ea04b06124b6bfbb15ba1be1dce2fac39eada"
+    },
+    {
+      "path": "Sorting/LeetCode/0977-squares-of-a-sorted-array/sort-squares.cpp",
+      "before": null,
+      "after": "6d0d4aea26514e91f78da5836ecce3cdfe48598c3420500a48cd58c9853b002f"
+    },
+    {
+      "path": "Strings/LeetCode/0013-roman-to-integer/subtractive-scan.cpp",
+      "before": null,
+      "after": "bc32dbc7471256a24fc9d7a70f0fa69e9ec13a864cb205c1c022bd3fe2cc37ba"
+    },
+    {
+      "path": "Bit-Manipulation/LeetCode/0136-single-number/xor--e8b6cf44.cpp",
+      "before": null,
+      "after": "e8b6cf44bcb4b9d8baf4ef9b7dc2f5208e753bc91434598adbfa4e64db081fd2"
+    },
+    {
+      "path": "Arrays/LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/brute-force.cpp",
+      "before": null,
+      "after": "d3619ef57057090f3ef475e9ad3e5f51a6b0d1f667f23dac58cac9d085ae9be0"
+    },
+    {
+      "path": "Arrays/LeetCode/1431-kids-with-the-greatest-number-of-candies/max-then-scan.cpp",
+      "before": null,
+      "after": "13f4f2b4c9872f5836b8b7fe6cd9e8e9ff74c299953437e3d28673260ead66b1"
+    },
+    {
+      "path": "Arrays/LeetCode/1470-shuffle-the-array/interleave.cpp",
+      "before": null,
+      "after": "3654cbe42f465f2dd37e0b4c9c42474284768831d57c14bc197074c5f9bb19ea"
+    },
+    {
+      "path": "Prefix-Sum/LeetCode/1480-running-sum-of-1d-array/output-prefix.cpp",
+      "before": null,
+      "after": "c5adde02c673f6e89a2dc8a66af37a47e014e737a573b98bd71bb8906b7df300"
+    },
+    {
+      "path": "Arrays/LeetCode/1512-number-of-good-pairs/brute-force.cpp",
+      "before": null,
+      "after": "1a702c9f28bf1670bdb29a5835fac97ebcb2b66f1a57ebdb17c2fb4fe175558d"
+    },
+    {
+      "path": "Arrays/LeetCode/1672-richest-customer-wealth/row-sum.cpp",
+      "before": null,
+      "after": "5faadfb76fb8d11695a26412680ace01800582ea08f2b9c86af91740107b3aec"
+    },
+    {
+      "path": "Arrays/LeetCode/1920-build-array-from-permutation/indexed-copy.cpp",
+      "before": null,
+      "after": "4e48acaf95688ae909713d390c69d97ca3f7331c050667040aa7e2bba016c0a2"
+    },
+    {
+      "path": "Arrays/LeetCode/1929-concatenation-of-array/double-copy.cpp",
+      "before": null,
+      "after": "19787228cfa16c50eccd8fd85b907fdaa0561c69749631bd121060287a8e1d84"
+    },
+    {
+      "path": "Sorting/LeetCode/0217-contains-duplicate/sort-scan.cpp",
+      "before": null,
+      "after": "054dd47e9c4d4a5f2ab11504e2df09dfa6a198df3b4e70f65c2c4030301f4d86"
+    },
+    {
+      "path": "Two-Pointers/LeetCode/0026-remove-duplicates-from-sorted-array/compaction.cpp",
+      "before": null,
+      "after": "127b5477cc3fb61b96aa8801e08ad8bffa31841a667ba1031d77e7b968f796f7"
+    },
+    {
+      "path": "Two-Pointers/LeetCode/0283-move-zeroes/compaction.cpp",
+      "before": null,
+      "after": "7f433f38d688464cf08fd02f41390ad664e92edc687aed0e33e2ce433ea30687"
+    },
+    {
+      "path": "Dynamic-Programming/LeetCode/0053-maximum-subarray/kadane.cpp",
+      "before": null,
+      "after": "a62c21861841760ff780a8984b546dd9efb0c2b5b737bae9a710c9ad945e564b"
+    },
+    {
+      "path": "Dynamic-Programming/LeetCode/0053-maximum-subarray/kadane.java",
+      "before": null,
+      "after": "eeaeb4335bd09c090f4d54d2e73b78313bcdf7734823fc8c0a258ff7fb27c577"
+    },
+    {
+      "path": "Trees/LeetCode/0094-binary-tree-inorder-traversal/recursive-inorder.cpp",
+      "before": null,
+      "after": "bd202e89b186e5623959a582ed4b6425f27dd9fbc2b035d2d58c67ff40d43461"
+    },
+    {
+      "path": ".gitcat/activity.svg",
+      "before": null,
+      "after": "d69781dd4aea6f8ec1e7634ba65a45f6f4ae323f005bad9002acd96bc86e5e1f"
+    },
+    {
+      "path": ".gitcat/schema-version.json",
+      "before": null,
+      "after": "659f7e41827e76690689ec414bf5796252f555ba52b34ecadabf1056cfe325f9"
+    },
+    {
+      "path": ".gitcat/index.json",
+      "before": null,
+      "after": "547e654263dbe2f6ec56febe4bea81777514f4a22877930bd66282dd560649f3"
+    },
+    {
+      "path": "README.md",
+      "before": "57052aebe28aa8c265a1a4ca87a4fe673360e68bf0d036e29792b3193bd176db",
+      "after": "bc6a5a59dfe541e700c720f8e0574a2fd12261387e8fb488963a34dbb8b40839"
+    },
+    {
+      "path": "Two-Pointers/LeetCode/0283-move-zeroes/README.md",
+      "before": null,
+      "after": "27f4ce687b7fac40b837db6210b5597387eb87e85691d2571b7819bef929ed9c"
+    },
+    {
+      "path": "Arrays/LeetCode/1512-number-of-good-pairs/README.md",
+      "before": null,
+      "after": "9a42494f0f26f6f3b20865ad563826bbed5a0fc926943d9b0eef2da5273b5837"
+    },
+    {
+      "path": "Sorting/LeetCode/0977-squares-of-a-sorted-array/README.md",
+      "before": null,
+      "after": "b3bb40600e935af31b8ff41823f519c7f20c6709cfb8890956a8126aeae6d39d"
+    },
+    {
+      "path": "Dynamic-Programming/LeetCode/0053-maximum-subarray/README.md",
+      "before": null,
+      "after": "96e54a26ca83fd7ff79e33b076933254b042afe268a481b8cb2653c35b24fe30"
+    },
+    {
+      "path": "Prefix-Sum/LeetCode/1480-running-sum-of-1d-array/README.md",
+      "before": null,
+      "after": "6ad2cb6cd4d9029b4bd247099f81641bf8e8c54dd625a39ffccf786134076b90"
+    },
+    {
+      "path": "Arrays/LeetCode/1920-build-array-from-permutation/README.md",
+      "before": null,
+      "after": "1b21cf1cd7c08c8bbca2b5331b4dc34e7c6e333adca5a3ac53ed8abfd5ffe666"
+    },
+    {
+      "path": "Arrays/LeetCode/0001-two-sum/README.md",
+      "before": null,
+      "after": "c53f2128b603c1d0e0ca001199401a7bf824ec69c558ed7bb8afbbc88e00c317"
+    },
+    {
+      "path": "Arrays/LeetCode/1929-concatenation-of-array/README.md",
+      "before": null,
+      "after": "61428b0de63b31c3ce53dd45630bf0905fc5a38234965c5adaf862345776262c"
+    },
+    {
+      "path": "Strings/LeetCode/0013-roman-to-integer/README.md",
+      "before": null,
+      "after": "e1efc2ba88818f21e6d2d4775e897a9c3703aea33b520280869d4ebb46b1fd33"
+    },
+    {
+      "path": "Arrays/LeetCode/1470-shuffle-the-array/README.md",
+      "before": null,
+      "after": "bde73056b8196819ae9db72be0e1e1acc4d6804f72884a215ce77eadadb9c256"
+    },
+    {
+      "path": "Bit-Manipulation/LeetCode/0136-single-number/README.md",
+      "before": null,
+      "after": "7a0719660dbac15a06a3701ecf09e2d62abce1a233da72cd60d28cc03a5b5932"
+    },
+    {
+      "path": "Arrays/LeetCode/1672-richest-customer-wealth/README.md",
+      "before": null,
+      "after": "13499464d2b5310b14c9006eaf9b5d39495a3b6ee6d43936f5680a90d478c2b7"
+    },
+    {
+      "path": "Sorting/LeetCode/0217-contains-duplicate/README.md",
+      "before": null,
+      "after": "d4a3f9f2276d0efd21c851165a9ba4155943ff9c1330c2e69a578182f9a3ced7"
+    },
+    {
+      "path": "Two-Pointers/LeetCode/0026-remove-duplicates-from-sorted-array/README.md",
+      "before": null,
+      "after": "1fe5ced9b1c53a4ad648bf36aa6d7c72406e1894344d10022022e2a0b9d10443"
+    },
+    {
+      "path": "Arrays/LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/README.md",
+      "before": null,
+      "after": "bbbd5b3a6d1453a506db505dcfd8bb7770bf88d73c49f4396c84509efc4f643f"
+    },
+    {
+      "path": "Arrays/LeetCode/1431-kids-with-the-greatest-number-of-candies/README.md",
+      "before": null,
+      "after": "745c332298a362e7f5fc5f20bb8b1d1106e928d114c2efd47a409e973048bf3b"
+    },
+    {
+      "path": "Trees/LeetCode/0094-binary-tree-inorder-traversal/README.md",
+      "before": null,
+      "after": "7cb82a65ec2e1bfae2f25253d2732e806a94ba40ce1cf038079380222d302747"
+    }
+  ]
+}
